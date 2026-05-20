@@ -47,3 +47,15 @@
 | 123 / NaN / Infinity | number    |
 | Symbol('id')         | symbol    |
 | "Hello"              | string    |
+
+### Bài 0.4 — Template Literal (10 phút)
+
+<img src="/Users/hanguyen/Documents/session_03_javascript/exercises/screenshots/Screenshot 2026-05-20 at 08.58.07.png" width="300" alt="" >
+
+### Bài 0.5 — Toán tử số học (10 phút)
+
+<img src="/Users/hanguyen/Documents/session_03_javascript/exercises/screenshots/Screenshot 2026-05-20 at 08.59.29.png" width="300" alt="" >
+
+### Bài 0.6 — Toán tử so sánh (10 phút)
+
+<img src="/Users/hanguyen/Documents/session_03_javascript/exercises/screenshots/Screenshot 2026-05-20 at 09.06.00.png" width="300" alt="" >
