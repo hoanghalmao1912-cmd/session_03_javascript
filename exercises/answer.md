@@ -37,3 +37,13 @@
 - Cũng giống như let nhưng const sẽ không cho phép thay đổi giá trị vì nó là hằng số việc đó giúp các lập trình viên có thể làm cho biến không bị gán lại giá trị bảo vệ tính toàn vẹn dữ liệu
 
 ### Bài 0.3 — Các kiểu dữ liệu (10 phút)
+
+- Dấu ""; ''; ``; đều được sử dụng để định nghĩa chuỗi, tuy nhiên 2 dấu "", ''; thì không thể chuyền biến vào được còn cái thứ 3 thì có thể chuyền biến cũng như hỗ trợ đa dòng
+
+| `Giá trị`            | `Kết quả` |
+| -------------------- | --------- |
+| undefined            | undefined |
+| true / false         | boolen    |
+| 123 / NaN / Infinity | number    |
+| Symbol('id')         | symbol    |
+| "Hello"              | string    |
